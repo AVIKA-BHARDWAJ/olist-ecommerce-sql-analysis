@@ -92,3 +92,4 @@ payments, reviews, category_translation
 
 <img width="1280" height="736" alt="image" src="https://github.com/user-attachments/assets/290d28c2-e99b-47cc-8a2f-1e0446a859d4" />
 
+Dataset link - https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
